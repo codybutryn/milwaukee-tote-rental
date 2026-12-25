@@ -29,6 +29,7 @@ Download the files and open `index.html` in a browser.
 - [ ] Write the rental agreement the payment page asks customers to accept
 - [ ] Confirm prices, fees, delivery windows and service area
 - [ ] Connect card payments, replacing `[SECURE CARD FORM]` in `book.html`
+- [ ] Remove the `noindex` line near the top of each page so search engines can list the site
 - [ ] Connect bookings and quotes to somewhere that saves them and checks tote stock
 
 Pages use [Vue](https://vuejs.org) 3.5.13, included in `js/vendor`.

@@ -1,0 +1,8 @@
+body{margin:0;background:#fff}
+a{color:#0f56c9}a:hover{color:#0a3c91}
+*{box-sizing:border-box}h1,h2,h3,p{margin:0}h1,h2,h3{text-wrap:balance}button,input,summary{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #16203a;outline-offset:3px}
+.cta{transition:transform .15s}.cta:hover{transform:translateY(-2px)}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}details[open] .pl{transform:rotate(45deg)}
+@media(prefers-reduced-motion:reduce){.cta{transition:none}}
+[v-cloak]{visibility:hidden}
